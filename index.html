@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carrousel Indigo</title>
 <meta name="description" content="Carrousel Indigo : petits objets vintage à vendre. Vintage te koop. Vintage finds for sale.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f2250'/%3E%3Cpath d='M12 30 32 14l20 16z' fill='%23c9a85a'/%3E%3Crect x='30' y='30' width='4' height='22' fill='%23c9a85a'/%3E%3C/svg%3E">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -16,7 +16,8 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-hei
 .band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
 nav{background:var(--ind);color:var(--cream);padding:12px max(5vw,16px);display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #b08d3c66}
-nav b{flex:1;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;letter-spacing:.32em}
+nav b{flex:1;display:flex;align-items:center;gap:14px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;letter-spacing:.32em}
+nav b img{outline:1px solid #c9a85a99;outline-offset:2px}
 nav b i{font-weight:500;letter-spacing:.06em;margin-left:.2em}
 nav button{background:transparent;color:var(--cream);border:1px solid #f3ede155;border-radius:0;min-height:44px;min-width:44px;font:600 13px "Work Sans",sans-serif;letter-spacing:.08em;cursor:pointer}
 nav button[aria-pressed=true]{border-color:var(--gold2);color:var(--gold2)}
@@ -42,7 +43,7 @@ footer{background:var(--ind);color:#d9d5e6;font-size:14px;border-top:1px solid #
 </head>
 <body>
 <nav>
-  <b>CARROUSEL<i>Indigo</i></b>
+  <b><img src="logo.svg" alt="" width="40" height="40">CARROUSEL<i>Indigo</i></b>
   <span id="langs"></span>
 </nav>
 
